@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Responsive Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+
+:root {
+  --black: #111;
+  --accent: #c9a96e;
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+
+h1 {
+  font-size: 40px;
+}
+
+
+.sidebar {
+  background: #f3f3f3;
+  padding: 20px;
+  height: 100%;
+}
+
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+@media (max-width: 576px) {
+  h1 { font-size: 22px; }
+}
+
+@media (max-width: 992px) {
+  h1 { font-size: 30px; }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">FASHION</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      ☰
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="text-center p-5">
+  <h1>My Fashion Portfolio</h1>
+  <p>Responsive Design with Bootstrap + Media Queries</p>
+</div>
+
+
+<div class="container">
+  <div class="row">
+
+    
+    <div class="col-lg-8">
+
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <img src="https://picsum.photos/300?1" class="card-img-top" loading="lazy">
+            <div class="card-body">
+              <h5>Project 1</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <img src="https://picsum.photos/300?2" class="card-img-top" loading="lazy">
+            <div class="card-body">
+              <h5>Project 2</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <img src="https://picsum.photos/300?3" class="card-img-top" loading="lazy">
+            <div class="card-body">
+              <h5>Project 3</h5>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+   
+    <div class="col-lg-4">
+      <div class="sidebar">
+        <h3>About Me</h3>
+        <p>Fashion student & designer.</p>
+
+        <h4>Contact</h4>
+        <p>Email: example@mail.com</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<footer class="text-center p-4 mt-5 bg-dark text-white">
+  © 2026 Portfolio
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
